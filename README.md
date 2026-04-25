@@ -117,8 +117,7 @@ The detection model is based on **YOLOv8s** (You Only Look Once, version 8, smal
 ```json
 {
   "type": "chair",
-  "size": "big",
-  "material": "unknown"
+  "size": "big"
 }
 ```
 
