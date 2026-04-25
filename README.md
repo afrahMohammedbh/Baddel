@@ -32,7 +32,7 @@ Users capture or upload a photo of an item. The system automatically:
 3. Verifies the item after physical delivery
 4. Converts pending points to **approved points** redeemable for coupons
 
-![Baddel App UI](https://sculpt-dragon-65885603.figma.site/)
+
 
 ---
 
@@ -298,5 +298,5 @@ View the full UI prototype on Figma:
 
 ## 👥 Team
 
-Baddel — Graduation Project  
+Afrah bashaddadah - Aya mohammed - Afnan kamel 
 Built with ❤️ to make the world a little greener.
